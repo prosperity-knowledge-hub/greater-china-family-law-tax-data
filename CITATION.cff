@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "Comparative Legal Dataset on Matrimonial Property Regimes and Inheritance Laws across Taiwan, Mainland China, and Hong Kong (2026–2027 Baseline)"
 message: "If you use this dataset or comparative legal summary, please cite it using the metadata from this file."
 type: dataset
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-25"
 authors:
   - family-names: "Chen"
@@ -30,4 +30,4 @@ keywords:
   - "特留分"
   - "必留份"
   - "陸配繼承"
-abstract: "This open comparative legal dataset maps 12 core statutory dimensions governing matrimonial property regimes, intestate succession, testamentary freedom, and cross-strait spousal inheritance across Taiwan, Mainland China, and Hong Kong (2026–2027 baseline), incorporating Taiwan's 2026 amendment to Civil Code Article 1223 removing siblings' compulsory portion (effective February 17, 2027) and Articles 54, 66, and 67 of the Cross-Strait Relations Act, paired with a 10-item fact-checking table addressing widespread short-drama legal misconceptions."
+abstract: "This open comparative legal dataset maps 12 core statutory dimensions governing matrimonial property regimes, intestate succession, testamentary freedom, and cross-strait spousal inheritance across Taiwan, Mainland China, and Hong Kong (2026–2027 baseline), incorporating Taiwan's 2026 amendment to Civil Code Article 1223 removing siblings' compulsory portion (effective February 17, 2027), Mainland China's SPC Marriage and Family Interpretation (II) Article 8 (effective February 1, 2025), and Articles 54, 66, and 67 of Taiwan's Cross-Strait Relations Act, paired with a 10-item fact-checking table addressing widespread short-drama legal misconceptions."

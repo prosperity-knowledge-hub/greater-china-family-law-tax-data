@@ -1,13 +1,14 @@
-# Greater China Comparative Family Law & Tax Dataset (`INOTES-DS-01` v1.0.0)
+# Greater China Comparative Family Law & Tax Dataset (`INOTES-DS-01` v1.0.1)
 
 **English Title:** Comparative Legal Dataset on Matrimonial Property Regimes and Inheritance Laws across Taiwan, Mainland China, and Hong Kong (2026–2027 Baseline)
 **繁體中文標題：** 兩岸三地（台灣、中國大陸、香港）婚姻財產制與繼承法比較數據集（2026–2027 基準）
 
 **Publisher / 研究發表主體：** Prosperity Knowledge Hub Limited（傳富智庫有限公司） — https://inotes.tw/
 **Lead Author / 研究主持：** Kuang Yuan Chen（ORCID: https://orcid.org/0009-0009-9627-0833 ）
-**Version / 版本：** `v1.0.0` (Released: `2026-12-25`)
+**Version / 版本：** `v1.0.1` (Updated: `2026-12-25`)
 **License / 授權條款：** [CC BY 4.0](LICENSE)
-**DOI:** `DOI: [待發布 GitHub Release v1.0.0 後自動填入]`
+**Concept DOI (Always points to latest version):** https://doi.org/10.5281/zenodo.25627820 (`10.5281/zenodo.25627820`)
+**Version 1.0.0 DOI:** https://doi.org/10.5281/zenodo.25627821 (`10.5281/zenodo.25627821`)
 
 ---
 
@@ -21,6 +22,7 @@ This open-access comparative legal dataset compiles **12 core statutory dimensio
 
 ## 2. Key 2026–2027 Legislative Highlight / 關鍵修法時間軸
 
+- **Mainland China SPC Marriage & Family Interpretation (II) Article 8 (`法釋〔2025〕1號`):** Promulgated January 15, 2025, effective **February 1, 2025** — clarifies divorce division rules for property purchased with parents' contributions during marriage (verified on `flk.npc.gov.cn`).
 - **Taiwan Civil Code Article 1223 Amendment (Siblings' Compulsory Portion Removed):** Passed by the Legislative Yuan on **July 28, 2026**, promulgated on **August 17, 2026**, and entering into force on **February 17, 2027** (pursuant to Article 12 of the Enforcement Act of the Part of Succession of the Civil Code).
 - **重要區別提醒：** 台灣修法**僅刪除兄弟姊妹之「特留分」**，並未刪除《民法》第 1138 條第三順位之「法定繼承權」。若未立遺囑且無前順位繼承人，兄弟姊妹仍得依法繼承；立有合法遺囑排除時，自 2027-02-17 起（繼承於施行日含當日後開始者）始不受特留分扣減。
 
@@ -58,6 +60,7 @@ This open-access comparative legal dataset compiles **12 core statutory dimensio
   - NPC National Database of Laws and Regulations: https://flk.npc.gov.cn/
   - Supreme People's Court: https://www.court.gov.cn/
 - **Hong Kong (香港｜電子版香港法例):**
+  - Cap. 10 Probate and Administration Ordinance: https://www.elegislation.gov.hk/hk/cap10
   - Cap. 30 Wills Ordinance: https://www.elegislation.gov.hk/hk/cap30
   - Cap. 73 Intestates' Estates Ordinance: https://www.elegislation.gov.hk/hk/cap73
   - Cap. 182 Married Persons Status Ordinance: https://www.elegislation.gov.hk/hk/cap182
@@ -69,8 +72,12 @@ This open-access comparative legal dataset compiles **12 core statutory dimensio
 ## 5. Companion Guide & Citation / 中文導讀與引用格式
 
 - **Companion Guide（中文完整導讀與更新維護頁）:** https://inotes.tw/
-- **Suggested Citation:**
-  > Chen, K. Y., & Prosperity Knowledge Hub Limited. (2026). *Comparative Legal Dataset on Matrimonial Property Regimes and Inheritance Laws across Taiwan, Mainland China, and Hong Kong (2026–2027 Baseline)* (Version 1.0.0) [Dataset]. Zenodo. `DOI: [待發布 GitHub Release v1.0.0 後自動填入]`
+- **Suggested Citation (All versions):**
+  > Chen, K. Y., & Prosperity Knowledge Hub Limited. (2026). *Comparative Legal Dataset on Matrimonial Property Regimes and Inheritance Laws across Taiwan, Mainland China, and Hong Kong (2026–2027 Baseline)* [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25627820
+
+### Changelog / 版本更新紀錄
+- **`v1.0.1` (2026-12-25):** Completed primary-page verbatim verification across Taiwan (`law.moj.gov.tw`), Mainland China (`flk.npc.gov.cn`), and Hong Kong (`elegislation.gov.hk/hk/cap10`, `cap30`, `cap73`, `cap182`, `cap192`, `cap481`). Added SPC Interpretation (II) Art. 8 (`法釋〔2025〕1號`, effective 2025-02-01) for parents' housing purchase contributions and Hong Kong 2006-02-11 estate duty abolition note.
+- **`v1.0.0` (2026-12-25):** Initial public dataset release (`10.5281/zenodo.25627821`).
 
 ---
 
