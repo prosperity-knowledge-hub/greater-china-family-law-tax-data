@@ -1,0 +1,46 @@
+{
+  "title": "Comparative Legal Dataset on Matrimonial Property Regimes and Inheritance Laws across Taiwan, Mainland China, and Hong Kong (2026–2027 Baseline)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "description": "<p><strong>English Abstract:</strong> This open comparative legal dataset maps 12 core statutory dimensions governing matrimonial property regimes, divorce asset division, intestate succession, testamentary freedom, and cross-strait spousal inheritance across Taiwan, Mainland China, and Hong Kong (2026–2027 baseline). It incorporates Taiwan's 2026 amendment to Civil Code Article 1223 removing siblings' compulsory portion (effective February 17, 2027, pursuant to Article 12 of the Enforcement Act of the Part of Succession of the Civil Code), alongside Articles 54, 66, and 67 of the Act Governing Relations between the People of the Taiwan Area and the Mainland Area. The release also includes a structured 10-item comparison table fact-checking widespread cross-strait short-drama and short-video legal misconceptions. This dataset is provided solely for educational and research purposes and does not constitute legal advice.</p><p><strong>繁體中文摘要：</strong>本開放比較法數據集系統性對照台灣、中國大陸與香港三地之核心婚姻財產制、離婚財產分配、法定繼承順位、遺囑自由限制與兩岸跨境繼承等 12 項法規維度（2026–2027 基準）。本版納入台灣民國 115 年（2026 年）修正公布《民法》第 1223 條刪除兄弟姊妹特留分（依《民法繼承編施行法》第 12 條定於 2027 年 2 月 17 日施行），以及《臺灣地區與大陸地區人民關係條例》第 54、66、67 條之重要規定；另附 10 項破解社群短劇法律誤導之結構化對照表。本資料僅供研究與教育參考，不構成個案法律意見。</p>",
+  "creators": [
+    {
+      "name": "Chen, Kuang Yuan",
+      "affiliation": "Prosperity Knowledge Hub Limited",
+      "orcid": "0009-0009-9627-0833"
+    },
+    {
+      "name": "Prosperity Knowledge Hub Limited",
+      "affiliation": "Prosperity Knowledge Hub Limited"
+    }
+  ],
+  "keywords": [
+    "comparative family law",
+    "matrimonial property regime",
+    "inheritance law",
+    "forced heirship",
+    "compulsory portion",
+    "Taiwan Civil Code",
+    "Mainland China Civil Code",
+    "Hong Kong Cap. 73",
+    "cross-strait marriage",
+    "兩岸三地",
+    "婚姻財產制",
+    "繼承法",
+    "特留分",
+    "必留份",
+    "陸配繼承"
+  ],
+  "license": "cc-by-4.0",
+  "language": "zho",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://inotes.tw/",
+      "relation": "isSupplementedBy",
+      "resource_type": "publication-report"
+    }
+  ],
+  "notes": "Version 1.0.0 baseline. Primary statutory texts in Mainland China and Hong Kong marked as pending direct primary-page check in the CSV verification_status column will be updated in subsequent releases upon verbatim official-portal verification."
+}
